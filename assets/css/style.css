@@ -62,7 +62,6 @@ a {
     background: #fff3;
     border-radius: 8px;
     text-align: center;
-    width: fill-available;
     margin: 4px;
     font-family: 'PT Sans', sans-serif;
 }
@@ -87,7 +86,6 @@ a {
     height: 100%;
     background-color: #1a1a1ab3 ;
     backdrop-filter: blur(3px);
-    display: flex;
     justify-content: center;
     align-items: center;
     transition: ease-in-out 400ms;
