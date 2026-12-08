@@ -22,6 +22,32 @@ a {
     text-decoration: none;
 }
 
+.bg {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: #86262e;
+    overflow: hidden;
+}
+
+.bgpic {
+    content: "";
+    position: absolute;
+    inset: -20px;
+    background: url("../images/bg.webp") center / cover no-repeat;
+    filter: blur(8px) contrast(110%);
+    z-index: 0;
+}
+.Noise {
+    opacity: .6;
+    mix-blend-mode: overlay;
+    background-image: url(../images/noise.svg);
+    position: absolute;
+    inset: 0;
+}
+
 .center {
     display: flex;
     justify-content: center;
@@ -41,7 +67,9 @@ a {
     border-radius: 50%;
     border: 2px solid white;
     background-color: #571a1f;
-    margin-bottom: 15px
+    margin-bottom: 15px;
+    background: url("../images/pfp.webp");
+    background-size: cover;
 }
 .nick {
     font-size: 19px;
