@@ -1,4 +1,4 @@
-<head> <!-- спасибо спасибо спасибо спасибо спасибо спасибо спасибо спасибо спасибо спасибо спасибо спасибо спасибо спасибо спасибо спасибо спасибо спасибо спасибо спасибо спасибо спасибо спасибо спасибо спасибо спасибо спасибо спасибо спасибо спасибо спасибо спасибо спасибо спасибо спасибо спасибо спасибо спасибо спасибо спасибо спасибо спасибо спасибо -->
+<head>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -41,10 +41,20 @@
                 </a>
             </div>
 
-        </div>
-        <div id="song">
-            <ion-icon name="musical-notes"></ion-icon>
-            <a id="songname" onclick="umami.track('song_playing_link');"></a>
+            <div class="np" id="np" aria-hidden="true" inert>
+                <div class="np-inner">
+                    <a class="np-card" id="np-link" target="_blank" rel="noopener" aria-label="Now playing on Last.fm">
+                        <span class="np-cover"><img id="np-img" alt="" decoding="async"></span>
+                        <span class="np-text">
+                <span class="np-title" id="np-title"></span>
+                <span class="np-artist" id="np-artist"></span>
+            </span>
+                        <span class="np-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+                        <span class="np-go" aria-hidden="true"></span>
+                    </a>
+                </div>
+            </div>
+
         </div>
     </div>
 </body>
