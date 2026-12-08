@@ -279,7 +279,15 @@ select {
     color: #ffffff9c;
     align-items: center;
 }
-#song>ion-icon {
+.ico {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    background-color: currentColor;
+    -webkit-mask: var(--icon) center / contain no-repeat;
+    mask: var(--icon) center / contain no-repeat;
+}
+#song>.ico {
     margin-right: 10px;
 }
 #song_lt {
